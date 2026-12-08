@@ -1,11 +1,9 @@
-# Agenda Fácil — Matriz
+# Agenda Fácil — Studio Neila Betcel
 
-Repositório base (template) do sistema de agendamento online desenvolvido pela **ASD - Agência de Soluções Digitais**.
+Ambiente de demonstração e agendamento online desenvolvido pela **ASD Digital** para cílios, sobrancelhas e cuidados com mãos e pés.
 
-## Objetivo
-Servir como ponto de partida padronizado para criar novos projetos de clientes de forma rápida e organizada, mantendo a estrutura principal intacta.
-
-## Como usar este template
-1. Clique em **Use this template** > **Create a new repository**.
-2. Dê o nome do novo projeto/cliente ao repositório.
-3. Personalize os dados, cores e informações específicas do cliente.
+## Serviços e Recursos
+- Extensão de Cílios, Cílios Tufos, Mega Brasileiro e Design de Sobrancelhas
+- Estética de Unhas: Postiça Realista, Spa dos Pés e Combos
+- Agendamento online com confirmação via WhatsApp
+- Painel de gestão simples e intuitivo
